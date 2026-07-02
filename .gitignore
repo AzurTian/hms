@@ -1,0 +1,11 @@
+target/
+node_modules/
+dist/
+.umi/
+.env
+*.log
+.idea/
+.vscode/
+uploads/
+data/
+openspec/changes/
